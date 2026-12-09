@@ -8,8 +8,8 @@ img{max-width:100%;height:auto}
 .wide{max-width:1040px}
 header.site{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:10}
 header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-.logo{font-weight:800;font-size:1.15rem;color:var(--ink);text-decoration:none}
-.logo span{color:var(--brand)}
+.logo{font-weight:800;font-size:1.15rem;color:#C2410C;text-decoration:none}
+.logo span{color:inherit}
 nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-size:.95rem}
 nav a:hover{color:var(--ink)}
 .hero{background:linear-gradient(180deg,#eef4ff 0%,#fff 100%);padding:64px 0 48px;text-align:center}
