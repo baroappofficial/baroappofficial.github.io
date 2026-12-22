@@ -179,3 +179,16 @@ footer.site p{margin:6px 0}
   .post-list li:before{top:16px}
   .specline span{border-right:0;border-bottom:1.5px solid var(--ink);width:50%}
 }
+
+/* 전·중·후 보고서 칸 구성 도식 (메인) */
+.trio{background:var(--white);border:3px solid var(--ink);padding:16px 14px 18px;box-shadow:10px 10px 0 rgba(28,25,23,.18)}
+.trio .t-cap{font-size:.9rem;font-weight:700;border-bottom:3px solid var(--brand);padding-bottom:8px;margin-bottom:12px}
+.trio .t-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.trio .t-cell{text-align:center;font-size:.86rem;line-height:1.35}
+.trio .t-cell i{display:block;aspect-ratio:4/3;border:2px solid var(--ink);margin-bottom:6px}
+.trio .c1 i{background:repeating-linear-gradient(115deg,#A8A29E 0 7px,#D6D3D1 7px 11px,#8C857F 11px 15px)}
+.trio .c2 i{background:linear-gradient(100deg,var(--brand-soft) 0 52%,#B8B2AD 52%)}
+.trio .c3 i{background:#FDBA74}
+.trio .t-cell small{display:block;color:var(--muted);font-size:.74rem;margin-top:2px}
+@media (max-width:860px){.fshot:has(.trio){max-width:340px;width:100%}}
+.fshot:has(.trio) .stamp{bottom:-24px;right:-6px}
